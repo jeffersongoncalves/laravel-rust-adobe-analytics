@@ -2,6 +2,10 @@
 
 # Laravel Rust Adobe Analytics
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-adobe-analytics?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-adobe-analytics/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-adobe-analytics/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-adobe-analytics/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-adobe-analytics?style=flat-square)](LICENSE.md)
+
 [Adobe Analytics 2.0 API](https://developer.adobe.com/analytics-apis/docs/2.0/) client for [Laravel for Rust](https://laravel.com/rust): report suites, dimensions, metrics, segments and ranked reports. Authenticates with OAuth server-to-server credentials (client credentials against Adobe IMS) and caches the token until shortly before it expires, or uses a fixed access token.
 
 Rust port of [jeffersongoncalves/laravel-adobe-analytics](https://github.com/jeffersongoncalves/laravel-adobe-analytics).
