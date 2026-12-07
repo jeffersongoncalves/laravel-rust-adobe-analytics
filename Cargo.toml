@@ -1,0 +1,16 @@
+[package]
+name = "laravel-rust-adobe-analytics"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "Adobe Analytics 2.0 API client for Laravel for Rust: report suites, dimensions, metrics, segments and reports, with cached OAuth server-to-server tokens"
+license = "MIT"
+repository = "https://github.com/jeffersongoncalves/laravel-rust-adobe-analytics"
+keywords = ["laravel", "adobe-analytics", "analytics", "reporting", "api-client"]
+
+[dependencies]
+laravel-rust = { version = "0.2.0", default-features = false }
+serde_json = "1"
+
+[dev-dependencies]
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
