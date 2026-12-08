@@ -16,7 +16,7 @@ Rust port of [jeffersongoncalves/laravel-adobe-analytics](https://github.com/jef
 
 ```toml
 [dependencies]
-laravel-rust-adobe-analytics = { git = "https://github.com/jeffersongoncalves/laravel-rust-adobe-analytics" }
+laravel-rust-adobe-analytics = "0.1"
 ```
 
 ```rust
